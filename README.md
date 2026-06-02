@@ -152,7 +152,14 @@ A curated list of awesome digital marketing tools, utilities, and resources.
 
 ## Contributing
 
-Contributions are welcome! Please read the contribution guidelines first.
+Contributions are highly encouraged! We'd love to hear your recommendations for other amazing digital marketing tools.
+
+To add a tool to this list:
+1. Fork this repository.
+2. Add your recommended tool in the appropriate category using the existing table format.
+3. Submit a Pull Request with a brief explanation of why the tool is awesome.
+
+If you don't want to create a Pull Request, feel free to open an **Issue** with your recommendation!
 
 ## License
 
