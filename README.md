@@ -149,6 +149,7 @@ A curated list of awesome digital marketing tools, utilities, and resources.
 | Tool Name & Description | Featured Recommendation | Popular Alternatives |
 | --- | --- | --- |
 | **YouTube Thumbnail Downloader**<br>Download YouTube thumbnails | **[YouTube Thumbnail Downloader](https://campaignmorph.com/tools/youtube-thumbnail-downloader)**<br>*(100% Free, Client-side)* | [Kapwing](https://www.kapwing.com/)<br>[Veed.io](https://www.veed.io/)<br>[InVideo](https://invideo.io/) |
+| **Blog-to-video / faceless video**<br>Turn blogs, PDFs, and prompts into editable videos | **[videos.social](https://videos.social/?utm_source=campaignmorph-awesome-digital-marketing-tools&utm_medium=directory&utm_campaign=listing-wave-d)**<br>*(Start free — 1 render included)* | [Pictory](https://pictory.ai/)<br>[InVideo](https://invideo.io/)<br>[Lumen5](https://www.lumen5.com/) |
 
 ## Contributing
 
