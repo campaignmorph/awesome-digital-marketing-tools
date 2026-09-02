@@ -102,6 +102,7 @@ A curated list of awesome digital marketing tools, utilities, and resources.
 | **Conversion Rate Calculator**<br>Calculate and project conversion growth | **[Conversion Rate Calculator](https://campaignmorph.com/tools/conversion-rate-calculator)**<br>*(100% Free, Client-side)* | [HubSpot Free Tools](https://www.hubspot.com/products/free-tools)<br>[Mailchimp](https://mailchimp.com/)<br>[Google Analytics](https://analytics.google.com/) |
 | **Marketing Budget Allocator**<br>Plan and allocate your marketing budget | **[Marketing Budget Allocator](https://campaignmorph.com/tools/marketing-budget-allocator)**<br>*(100% Free, Client-side)* | [HubSpot Free Tools](https://www.hubspot.com/products/free-tools)<br>[Mailchimp](https://mailchimp.com/)<br>[Google Analytics](https://analytics.google.com/) |
 | **URL Cleaner**<br>Sanitize and clean your URLs | **[URL Cleaner](https://campaignmorph.com/tools/url-cleaner)**<br>*(100% Free, Client-side)* | [HubSpot Free Tools](https://www.hubspot.com/products/free-tools)<br>[Mailchimp](https://mailchimp.com/)<br>[Google Analytics](https://analytics.google.com/) |
+| **BulkPublish**<br>AI-agent social media publishing | **[BulkPublish](https://app.bulkpublish.com/docs)**<br>*(API and MCP access)* | [Buffer](https://buffer.com/)<br>[Hootsuite](https://hootsuite.com/)<br>[SocialBee](https://socialbee.io/) |
 
 ## PDF Tools
 
