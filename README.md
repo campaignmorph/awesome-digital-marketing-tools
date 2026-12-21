@@ -113,6 +113,7 @@ A curated list of awesome digital marketing tools, utilities, and resources.
 | **Scan to PDF**<br>Scan documents to PDF via camera | **[Scan to PDF](https://campaignmorph.com/tools/scan-to-pdf)**<br>*(100% Free, Client-side)* | [iLovePDF](https://www.ilovepdf.com/)<br>[Smallpdf](https://smallpdf.com/)<br>[Adobe Acrobat Online](https://www.adobe.com/acrobat/online.html) |
 | **Image to PDF Converter**<br>Convert images to PDF format | **[Image to PDF Converter](https://campaignmorph.com/tools/image-to-pdf)**<br>*(100% Free, Client-side)* | [iLovePDF](https://www.ilovepdf.com/)<br>[Smallpdf](https://smallpdf.com/)<br>[Adobe Acrobat Online](https://www.adobe.com/acrobat/online.html) |
 | **PDF Metadata Updater**<br>Edit PDF Title, Author, and Tags | **[PDF Metadata Updater](https://campaignmorph.com/tools/pdf-metadata-updater)**<br>*(100% Free, Client-side)* | [iLovePDF](https://www.ilovepdf.com/)<br>[Smallpdf](https://smallpdf.com/)<br>[Adobe Acrobat Online](https://www.adobe.com/acrobat/online.html) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents, useful for sales and go-to-market workflows. | - |
 
 ## QR & Links
 
